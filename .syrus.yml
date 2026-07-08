@@ -1,0 +1,13 @@
+# .syrus.yml — Syrus harness configuration for this repository.
+# See Syrus docs for the full schema.
+
+# prepare: shell commands Syrus runs before each agent run to install
+# dependencies or build artifacts. Expand this list when the repo gains
+# a package manager or build step (e.g. `npm ci`, `bundle install`).
+prepare: []
+
+# graders: commands Syrus runs after each PR to validate the changes.
+# Replace the placeholder below with real lint/test/typecheck commands
+# once a test suite is in place.
+graders:
+  - echo 'No tests yet'
